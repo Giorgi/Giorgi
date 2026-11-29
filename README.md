@@ -10,7 +10,7 @@ I build .NET database libraries and developer tools:
 - **[DuckDB.NET](https://github.com/Giorgi/DuckDB.NET)** - native bindings and an ADO.NET provider for DuckDB
 - **[DuckDB.ExtensionKit](https://github.com/Giorgi/DuckDB.ExtensionKit)** / **[SharpPostgres](https://github.com/Giorgi/SharpPostgres)** - DuckDB and PostgreSQL database extensions written in C# and compiled with .NET AOT
 - **[EntityFramework.Exceptions](https://github.com/Giorgi/EntityFramework.Exceptions)** - typed exceptions for EF Core across five database providers
-- **[EFCore.Visualizer](https://github.com/Giorgi/EFCore.Visualizer)** - query plans inside the Visual Studio debugger
+- **[EFCore.Visualizer](https://github.com/Giorgi/EFCore.Visualizer)** - query plans inside the Visual Studio debugger, VS Code, Rider and LINQPad
 
 **<!--nuget-downloads-->47M+<!--/nuget-downloads--> NuGet downloads**, **<!--github-stars-->4,200+<!--/github-stars--> stars**.
 
